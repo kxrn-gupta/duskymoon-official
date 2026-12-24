@@ -4,13 +4,13 @@ export default function Footer() {
   return (
     <footer className="bg-[#0A0A0A] border-t border-[#2A2A2A] py-12">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
             <h3 className="text-[#EAEAEA] text-lg font-bold tracking-widest uppercase mb-4">
               DuskyMoon
             </h3>
             <p className="text-[#A3A3A3] text-sm leading-relaxed">
-              Independent record label. Cinematic minimalism. Forward-thinking music.
+              Independent record label, official book publishing imprint, and editorial house. A creative division of Gupta Ventures (New Delhi, India).
             </p>
           </div>
           <div>
@@ -29,8 +29,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/publishing" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
+                  Book Publishing
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
-                  Demo Drop
+                  Submissions
                 </Link>
               </li>
             </ul>
@@ -57,12 +62,36 @@ export default function Footer() {
               </li>
             </ul>
           </div>
+          <div>
+            <h4 className="text-[#EAEAEA] text-sm font-semibold tracking-wider uppercase mb-4">
+              Ecosystem
+            </h4>
+            <ul className="space-y-2">
+              <li>
+                <a href="https://www.crunchbase.com/organization/gupta-ventures" target="_blank" rel="noopener noreferrer" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
+                  Gupta Ventures (Parent)
+                </a>
+              </li>
+              <li>
+                <a href="https://noirwear.in" target="_blank" rel="noopener noreferrer" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
+                  NOIRWEAR (Apparel)
+                </a>
+              </li>
+              <li>
+                <a href="https://kxrn.is-a.dev" target="_blank" rel="noopener noreferrer" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
+                  Karan Gupta (Founder)
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
         <div className="border-t border-[#2A2A2A] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-[#A3A3A3] text-xs">
-            &copy; {new Date().getFullYear()} DuskyMoon Productions. All rights reserved.
+            &copy; {new Date().getFullYear()} DuskyMoon Productions &middot; Gupta Ventures. All rights reserved.
           </p>
-          <p>Founded by <a href="https://kxrn.is-a.dev" rel="dofollow" target="_blank" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors">Kxrn</a></p>
+          <p className="text-xs text-[#A3A3A3]">
+            Founded by <a href="https://kxrn.is-a.dev" rel="dofollow" target="_blank" className="text-[#EAEAEA] hover:text-[#A3A3A3] transition-colors">Karan Gupta (Kxrn)</a>
+          </p>
         </div>
       </div>
     </footer>

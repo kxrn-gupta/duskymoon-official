@@ -1,21 +1,33 @@
 # DuskyMoon Productions
 
-DuskyMoon Productions is an independent record label founded by **Kxrn** (Chitresh), an Indian music producer and software developer. The label focuses on shaping the future of sound through cinematic, forward-thinking music.
+DuskyMoon Productions is the creative, music, and publishing division of **Gupta Ventures** (founded by **Karan Gupta / Chitresh**, also known as **Kxrn**), based in New Delhi, India.
+
+## What We Do
+1. **Music & Record Label:** Independent music production, cinematic sound design, and global distribution across Spotify, Apple Music, and YouTube Music.
+2. **Book Publishing (Imprint of Gupta Ventures):** Official commercial book publishing imprint (Commercial Publisher registration submitted to RRRNA / ISBN India under parent entity Gupta Ventures) supporting print-on-demand and digital editions.
+3. **Articles & Editorial:** Long-form essays, creative storytelling, and cultural/technical commentary.
+
+## Corporate & Brand Structure
+- **Parent Entity:** Gupta Ventures (Sole Proprietorship, New Delhi, India; Udyam: `UDYAM-DL-06-0214843`; GSTIN: `07DKNPC0003F1ZT`)
+- **Creative & Publishing Division:** DuskyMoon Productions (`https://duskymoon.vercel.app`)
+- **Apparel & D2C Streetwear Division:** NOIRWEAR (`https://noirwear.in`)
+- **Founder:** Karan Gupta / Chitresh (`Kxrn`) — [kxrn.is-a.dev](https://kxrn.is-a.dev)
 
 ## Roster
+- **Kxrn (Karan Gupta / Chitresh)** — Founder, Producer & Author.
+- **Ankit** — Artist & Vocalist (featured on *Sapne*).
+- **Aman** — Guitarist & Musician.
 
-- **Kxrn** — Founder & Artist. Indian music producer and software developer.
-- **Ankit** — Artist. Frequent collaborator, featured on 'Sapne'.
-- **Aman** — Artist. Guitarist and musician. Co-artist at DuskyMoon Productions.
+## Catalog & Releases
+- **Sapne** (Single, August 2026) — Cinematic release by Kxrn.
+- **Book Publishing Imprint** — Accepting manuscript & editorial collaborations for upcoming 2027 print/digital ISBN catalog.
 
-## Releases
-
-- **Sapne** (Single) — Released August 2026. A cinematic journey through dreams and reality.
-
-## Links
-
-- [Founder's Portfolio](https://kxrn.is-a.dev)
+## Official Links
 - [DuskyMoon Productions Official Site](https://duskymoon.vercel.app)
-- [Instagram — Kxrn](https://www.instagram.com/kxrn_gupta/)
+- [Publishing & Imprint Details](https://duskymoon.vercel.app/publishing)
+- [Founder Portfolio](https://kxrn.is-a.dev)
+- [Gupta Ventures on Crunchbase](https://www.crunchbase.com/organization/gupta-ventures)
+- [Gupta Ventures on Wikidata](https://www.wikidata.org/wiki/Q141645844)
 - [Instagram — DuskyMoon](https://www.instagram.com/duskymoonproductions)
+- [YouTube — DuskyMoon](https://www.youtube.com/@DUSKYMOON_PRODUCTIONS)
 - [Spotify — Kxrn](https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2)
