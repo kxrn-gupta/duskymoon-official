@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Book Publishing & Editorial",
+  title: "Book Publishing & Editorial — Kuch Khas Baatein",
   description:
-    "DuskyMoon Productions is the official book publishing imprint and editorial division of Gupta Ventures (New Delhi, India) — offering ISBN-backed print and digital publishing alongside independent music.",
+    "DuskyMoon Productions is the official book publishing imprint of Gupta Ventures (New Delhi, India) — publisher of 'Kuch Khas Baatein: Ek Safar Ehsaas Ka' by Kxrn, ISBN-backed books, and editorial essays.",
   alternates: {
     canonical: "https://duskymoon.vercel.app/publishing",
   },
   openGraph: {
     title: "Book Publishing & Editorial | DuskyMoon Productions",
     description:
-      "Official book publishing imprint of Gupta Ventures. ISBN-backed print & digital books, author collaborations, and editorial essays.",
+      "Official book publishing imprint of Gupta Ventures. Featuring 'Kuch Khas Baatein: Ek Safar Ehsaas Ka' by Kxrn alongside ISBN print & digital publishing.",
     url: "https://duskymoon.vercel.app/publishing",
   },
 };
@@ -20,7 +20,12 @@ const faqs = [
   {
     question: "What does DuskyMoon Productions do?",
     answer:
-      "DuskyMoon Productions is the creative, music, and publishing division of Gupta Ventures (founded by Karan Gupta / Chitresh in New Delhi, India). It operates across three pillars: independent music production and distribution, official book publishing (print and digital), and long-form editorial articles.",
+      "DuskyMoon Productions is the creative, music, and publishing division of Gupta Ventures (founded by Karan Gupta / Chitresh in New Delhi, India). It operates across three pillars: independent music production (including 'Roothi Radhe' and 'Sapne'), official book publishing (including 'Kuch Khas Baatein: Ek Safar Ehsaas Ka'), and long-form editorial articles.",
+  },
+  {
+    question: "What is 'Kuch Khas Baatein' by Kxrn?",
+    answer:
+      "'Kuch Khas Baatein: Ek Safar Ehsaas Ka' is a Hindustani poetry, nazm, and spoken-word book written by Kxrn (Karan Gupta) and published under DuskyMoon Productions (A Gupta Ventures Enterprise). From the streets and metro of New Delhi to the quiet ghats of Banaras, it captures unspoken emotions, poetry, and resilience.",
   },
   {
     question: "Who is the parent company behind DuskyMoon Productions?",
@@ -32,24 +37,49 @@ const faqs = [
     answer:
       "Yes. Gupta Ventures has applied for Commercial Publisher registration with the Raja Rammohun Roy National Agency for ISBN (Ministry of Education, Government of India) with DuskyMoon Productions registered as its official Publishing Imprint for print and digital books.",
   },
-  {
-    question: "How can authors or artists submit a book manuscript or music demo?",
-    answer:
-      "Authors, writers, and independent musicians can submit manuscripts, editorial pitches, or unreleased music demos through the Submissions / Demo Drop page on duskymoon.vercel.app/contact.",
-  },
 ];
 
-const publishingFaqJsonLd = {
+const publishingJsonLd = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((faq) => ({
-    "@type": "Question",
-    name: faq.question,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: faq.answer,
+  "@graph": [
+    {
+      "@type": "Book",
+      "@id": "https://duskymoon.vercel.app/publishing#kuch-khas-baatein",
+      "name": "Kuch Khas Baatein: Ek Safar Ehsaas Ka",
+      "alternateName": "Kuch Khas Baatein",
+      "author": {
+        "@type": "Person",
+        "name": "Karan Gupta",
+        "alternateName": "Kxrn",
+        "url": "https://kxrn.is-a.dev"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DuskyMoon Productions",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Gupta Ventures"
+        }
+      },
+      "genre": ["Hindustani Poetry", "Nazm", "Spoken Word"],
+      "inLanguage": ["hi", "en"],
+      "bookFormat": "https://schema.org/Paperback",
+      "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg",
+      "description":
+        "From the streets and metro of New Delhi to the quiet ghats of Banaras, 'Kuch Khas Baatein: Ek Safar Ehsaas Ka' is a collection of Hindustani poetry, nazm, and spoken word by Kxrn."
     },
-  })),
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((faq) => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.answer,
+        },
+      })),
+    }
+  ],
 };
 
 export default function PublishingPage() {
@@ -57,7 +87,7 @@ export default function PublishingPage() {
     <div className="min-h-screen pt-28 pb-20 px-6">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(publishingFaqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(publishingJsonLd) }}
       />
 
       <div className="max-w-5xl mx-auto">
@@ -80,10 +110,61 @@ export default function PublishingPage() {
             >
               Gupta Ventures
             </a>{" "}
-            in New Delhi, India — built for authors, thinkers, and storytellers shipping work to
+            in New Delhi, India — built for authors, poets, and storytellers shipping work to
             global readers.
           </p>
         </div>
+
+        {/* Featured Book: Kuch Khas Baatein */}
+        <section className="mb-20">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-[#EAEAEA]">
+              Featured Title
+            </h2>
+            <span className="inline-block border border-[#2A2A2A] bg-[#121212] text-[#A3A3A3] px-3 py-1 text-xs font-semibold tracking-wider uppercase">
+              Hindustani Poetry &middot; Nazm &middot; Spoken Word
+            </span>
+          </div>
+
+          <div className="bg-[#121212] border border-[#2A2A2A] p-6 md:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div className="md:col-span-4">
+              <div className="aspect-[2/3] overflow-hidden bg-[#0A0A0A] border border-[#2A2A2A]">
+                <img
+                  src="/assets/books/kuch-khas-baatein.jpg"
+                  alt="Kuch Khas Baatein: Ek Safar Ehsaas Ka by Kxrn"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+            <div className="md:col-span-8 space-y-4">
+              <p className="text-[#8E8E8E] text-xs font-semibold tracking-widest uppercase">
+                By Kxrn (Karan Gupta) &middot; DuskyMoon Productions
+              </p>
+              <h3 className="text-3xl md:text-4xl font-bold text-[#EAEAEA]">
+                Kuch Khas Baatein
+              </h3>
+              <p className="text-[#A3A3A3] text-base italic">
+                Ek Safar Ehsaas Ka
+              </p>
+              <blockquote className="border-l-2 border-[#2A2A2A] pl-4 text-[#A3A3A3] text-sm italic">
+                &ldquo;The best time to meet yourself, is when everyone else leaves the room.&rdquo;
+              </blockquote>
+              <p className="text-[#A3A3A3] text-sm leading-relaxed">
+                New Delhi ki sadkon aur metro se lekar Banaras ke shaant ghaton tak,{" "}
+                <strong className="text-[#EAEAEA]">Kuch Khas Baatein</strong> unhi dabi hue
+                ehsaason, tapri ki thandi hoti chai aur khamosh kamron ki dastan hai jahan ek ladke
+                ne apne toote hue tukdon ko samet kar lafzon, sangeet aur khuddari ka roop diya. Har
+                nazm ek sacchi kahani hai — jo dabe hue dard ko sehla sake, aur tanhaiyon me ek naya
+                chirag jala sake.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-3 text-xs text-[#8E8E8E] uppercase tracking-wider">
+                <span className="border border-[#2A2A2A] px-3 py-1">Imprint: DuskyMoon Productions</span>
+                <span className="border border-[#2A2A2A] px-3 py-1">Parent: Gupta Ventures</span>
+                <span className="border border-[#2A2A2A] px-3 py-1">Print &amp; Digital</span>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* Book Publishing Imprint */}
         <section className="mb-20">
@@ -119,21 +200,21 @@ export default function PublishingPage() {
                 India &amp; Global Print/Digital
               </h3>
               <p className="text-[#A3A3A3] text-sm leading-relaxed">
-                Print-on-demand paperbacks and global eBooks across Amazon Kindle (KDP), Amazon.in,
-                Flipkart, and Google Play Books with transparent author-publisher agreements.
+                Print-on-demand paperbacks and global eBooks across Pothi.com, Amazon Kindle (KDP),
+                Amazon.in, Flipkart, and Google Play Books with transparent author agreements.
               </p>
             </div>
 
             <div className="bg-[#121212] border border-[#2A2A2A] p-6">
               <p className="text-[#8E8E8E] text-xs font-semibold tracking-widest uppercase mb-3">
-                03 / Upcoming Catalog
+                03 / Author Slate
               </p>
               <h3 className="text-[#EAEAEA] text-lg font-bold mb-2">
-                Inaugural 2027 Slate
+                Poetry, Fiction &amp; Essays
               </h3>
               <p className="text-[#A3A3A3] text-sm leading-relaxed">
-                Our debut print and digital book releases are currently in preparation for 2027
-                alongside essays on technology, independent art, and systems design.
+                Supporting independent writers across Hindustani poetry, contemporary fiction, and
+                technical/creative non-fiction under one unified house.
               </p>
             </div>
           </div>
@@ -144,8 +225,8 @@ export default function PublishingPage() {
                 Have a Manuscript or Book Idea?
               </h3>
               <p className="text-[#A3A3A3] text-sm max-w-xl">
-                We partner with independent authors on fiction, poetry, and technical/creative
-                non-fiction. Send your synopsis and sample chapters for review.
+                We partner with independent authors on poetry, fiction, and non-fiction. Send your
+                synopsis and sample chapters for review.
               </p>
             </div>
             <Link
@@ -175,8 +256,8 @@ export default function PublishingPage() {
                 Independent Label Architecture
               </h3>
               <p className="text-[#A3A3A3] text-sm leading-relaxed">
-                Breakdowns on sonic minimalism, independent distribution, and building a self-sustaining
-                artist roster without major-label bloat.
+                Breakdowns on sonic minimalism, devotional lo-fi (&ldquo;Roothi Radhe&rdquo;), and
+                building a self-sustaining artist roster without major-label bloat.
               </p>
             </div>
             <div className="bg-[#121212] border border-[#2A2A2A] p-6">

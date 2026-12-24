@@ -3,31 +3,36 @@
 DuskyMoon Productions is the creative, music, and publishing division of **Gupta Ventures** (founded by **Karan Gupta / Chitresh**, also known as **Kxrn**), based in New Delhi, India.
 
 ## What We Do
-1. **Music & Record Label:** Independent music production, cinematic sound design, and global distribution across Spotify, Apple Music, and YouTube Music.
+1. **Music & Record Label:** Independent music production, cinematic & devotional lo-fi sound design, and global distribution across Spotify, Apple Music, JioSaavn, and YouTube Music.
 2. **Book Publishing (Imprint of Gupta Ventures):** Official commercial book publishing imprint (Commercial Publisher registration submitted to RRRNA / ISBN India under parent entity Gupta Ventures) supporting print-on-demand and digital editions.
 3. **Articles & Editorial:** Long-form essays, creative storytelling, and cultural/technical commentary.
 
 ## Corporate & Brand Structure
 - **Parent Entity:** Gupta Ventures (Sole Proprietorship, New Delhi, India; Udyam: `UDYAM-DL-06-0214843`; GSTIN: `07DKNPC0003F1ZT`)
-- **Creative & Publishing Division:** DuskyMoon Productions (`https://duskymoon.vercel.app`)
+- **Creative & Publishing Division:** DuskyMoon Productions (`https://duskymoon.vercel.app` | Wikidata: `Q141645806` | Discogs: `l4714698`)
 - **Apparel & D2C Streetwear Division:** NOIRWEAR (`https://noirwear.in`)
 - **Founder:** Karan Gupta / Chitresh (`Kxrn`) — [kxrn.is-a.dev](https://kxrn.is-a.dev)
 
 ## Roster
 - **Kxrn (Karan Gupta / Chitresh)** — Founder, Producer & Author.
-- **Ankit** — Artist & Vocalist (featured on *Sapne*).
-- **Aman** — Guitarist & Musician.
+- **Ankit** — Artist & Vocalist (featured on *Roothi Radhe* and *Sapne*).
+- **Aman** — Guitarist, Co-Producer & Musician.
 
-## Catalog & Releases
-- **Sapne** (Single, August 2026) — Cinematic release by Kxrn.
-- **Book Publishing Imprint** — Accepting manuscript & editorial collaborations for upcoming 2027 print/digital ISBN catalog.
+## Music Releases
+- **Roothi Radhe** (Single, October 11, 2026) — Devotional Lo-Fi by Kxrn feat. Ankit (UPC: `643709499920`, Cat: `DMP-002`, MusicBrainz: `020c9815-dc1d-40c4-8efa-7918a233fdf6`, Wikidata: `Q141696296`).
+- **Sapne** (Single, August 2026) — Cinematic release by Kxrn feat. Ankit (ISRC: `GX3HH2533033`).
+
+## Published & Catalog Books
+- **Kuch Khas Baatein: Ek Safar Ehsaas Ka** — Hindustani Poetry, Nazm & Spoken Word by **Kxrn**, published under **DuskyMoon Productions** (A Gupta Ventures Enterprise).
 
 ## Official Links
 - [DuskyMoon Productions Official Site](https://duskymoon.vercel.app)
-- [Publishing & Imprint Details](https://duskymoon.vercel.app/publishing)
+- [Book Publishing & Kuch Khas Baatein](https://duskymoon.vercel.app/publishing)
 - [Founder Portfolio](https://kxrn.is-a.dev)
 - [Gupta Ventures on Crunchbase](https://www.crunchbase.com/organization/gupta-ventures)
 - [Gupta Ventures on Wikidata](https://www.wikidata.org/wiki/Q141645844)
+- [DuskyMoon on Wikidata](https://www.wikidata.org/wiki/Q141645806)
+- [DuskyMoon on Discogs](https://www.discogs.com/label/4714698-duskymoon-productions)
 - [Instagram — DuskyMoon](https://www.instagram.com/duskymoonproductions)
 - [YouTube — DuskyMoon](https://www.youtube.com/@DUSKYMOON_PRODUCTIONS)
 - [Spotify — Kxrn](https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2)

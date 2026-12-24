@@ -71,7 +71,7 @@ export default function Home() {
             transition={{ duration: 1.2, ease: [0.25, 0.1, 0.25, 1], delay: 0.4 }}
             className="text-6xl md:text-8xl lg:text-9xl font-bold tracking-tight text-[#EAEAEA] mb-8"
           >
-            SAPNE
+            ROOTHI RADHE
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 15 }}
@@ -79,7 +79,7 @@ export default function Home() {
             transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1], delay: 0.7 }}
             className="text-[#A3A3A3] text-lg mb-10 max-w-lg mx-auto"
           >
-            A cinematic journey through dreams and reality — by the music, book publishing &amp; editorial arm of Gupta Ventures.
+            A soulful devotional lo-fi journey by Kxrn &amp; Ankit — from the music, book publishing &amp; editorial arm of Gupta Ventures.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 15 }}

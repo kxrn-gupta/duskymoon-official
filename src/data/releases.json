@@ -1,13 +1,26 @@
 [
   {
+    "id": "roothi-radhe",
+    "title": "Roothi Radhe",
+    "type": "Single",
+    "releaseDate": "2026-10-11",
+    "coverArt": "/assets/releases/roothi-radhe.jpg",
+    "artists": ["Kxrn", "Ankit"],
+    "links": {
+      "spotify": "https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2",
+      "appleMusic": "https://music.apple.com/gb/artist/kxrn-gupta/1816229675",
+      "youtube": "https://www.jiosaavn.com/song/roothi-radhe/Fz9dQw1kAQo"
+    }
+  },
+  {
     "id": "sapne",
     "title": "Sapne",
     "type": "Single",
     "releaseDate": "2026-08-01",
     "coverArt": "/assets/releases/sapne.png",
-    "artists": ["Kxrn"],
+    "artists": ["Kxrn", "Ankit"],
     "links": {
-      "spotify": "https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2",
+      "spotify": "https://open.spotify.com/track/01zlbkclGL6OlMpekdfBZD",
       "appleMusic": "https://music.apple.com/gb/artist/kxrn-gupta/1816229675",
       "youtube": "https://youtu.be/9I_mIKX6Vro?si=txYqcflO9EdTec7b"
     }
