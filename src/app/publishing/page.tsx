@@ -64,13 +64,23 @@ const publishingJsonLd = {
       "genre": ["Hindustani Poetry", "Nazm", "Spoken Word"],
       "inLanguage": ["hi", "en"],
       "isbn": "978-81-66172-83-0",
+      "datePublished": "2026-11-27",
       "numberOfPages": 58,
       "bookFormat": "https://schema.org/Paperback",
       "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "249",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.in/dp/B0HTKFJF8W"
+      },
       "sameAs": [
         "https://www.amazon.in/dp/B0HTKFJF8W",
+        "https://amzn.in/d/0fKrxr0a",
         "https://openlibrary.org/works/OL46718887W",
-        "https://www.wikidata.org/wiki/Q142387925"
+        "https://www.wikidata.org/wiki/Q142387925",
+        "https://www.wikidata.org/wiki/Q142387992"
       ],
       "description":
         "From the streets and metro of New Delhi to the quiet ghats of Banaras, 'Kuch Khas Baatein: Ek Safar Ehsaas Ka' is a collection of Hindustani poetry, nazm, and spoken word by Kxrn."
@@ -166,8 +176,9 @@ export default function PublishingPage() {
               </p>
               <div className="pt-2 flex flex-wrap gap-2 sm:gap-3 text-[11px] sm:text-xs text-[#8E8E8E] uppercase tracking-wider">
                 <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">ISBN-13: 978-81-66172-83-0</span>
-                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">58 Pages &middot; Paperback</span>
-                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">Imprint: DuskyMoon Productions</span>
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">ISBN-10: 8166172836</span>
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">58 Pages &middot; Paperback &middot; &#8377;249</span>
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">Published: Nov 27, 2026</span>
               </div>
               <div className="pt-4 flex flex-col sm:flex-row flex-wrap gap-3">
                 <a

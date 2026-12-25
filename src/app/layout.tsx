@@ -195,6 +195,7 @@ const jsonLd = {
       "@id": "https://duskymoon.vercel.app/publishing#kuch-khas-baatein",
       "name": "Kuch Khas Baatein: Ek Safar Ehsaas Ka",
       "isbn": "978-81-66172-83-0",
+      "datePublished": "2026-11-27",
       "numberOfPages": 58,
       "bookFormat": "https://schema.org/Paperback",
       "author": {
@@ -207,8 +208,10 @@ const jsonLd = {
       "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg",
       "sameAs": [
         "https://www.amazon.in/dp/B0HTKFJF8W",
+        "https://amzn.in/d/0fKrxr0a",
         "https://openlibrary.org/works/OL46718887W",
-        "https://www.wikidata.org/wiki/Q142387925"
+        "https://www.wikidata.org/wiki/Q142387925",
+        "https://www.wikidata.org/wiki/Q142387992"
       ]
     },
     {
