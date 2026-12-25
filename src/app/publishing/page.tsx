@@ -63,8 +63,15 @@ const publishingJsonLd = {
       },
       "genre": ["Hindustani Poetry", "Nazm", "Spoken Word"],
       "inLanguage": ["hi", "en"],
+      "isbn": "978-81-66172-83-0",
+      "numberOfPages": 58,
       "bookFormat": "https://schema.org/Paperback",
       "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg",
+      "sameAs": [
+        "https://www.amazon.in/dp/B0HTKFJF8W",
+        "https://openlibrary.org/works/OL46718887W",
+        "https://www.wikidata.org/wiki/Q142387925"
+      ],
       "description":
         "From the streets and metro of New Delhi to the quiet ghats of Banaras, 'Kuch Khas Baatein: Ek Safar Ehsaas Ka' is a collection of Hindustani poetry, nazm, and spoken word by Kxrn."
     },
@@ -158,9 +165,35 @@ export default function PublishingPage() {
                 chirag jala sake.
               </p>
               <div className="pt-2 flex flex-wrap gap-3 text-xs text-[#8E8E8E] uppercase tracking-wider">
+                <span className="border border-[#2A2A2A] px-3 py-1">ISBN-13: 978-81-66172-83-0</span>
+                <span className="border border-[#2A2A2A] px-3 py-1">58 Pages &middot; Paperback</span>
                 <span className="border border-[#2A2A2A] px-3 py-1">Imprint: DuskyMoon Productions</span>
-                <span className="border border-[#2A2A2A] px-3 py-1">Parent: Gupta Ventures</span>
-                <span className="border border-[#2A2A2A] px-3 py-1">Print &amp; Digital</span>
+              </div>
+              <div className="pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://www.amazon.in/dp/B0HTKFJF8W"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-[#EAEAEA] text-[#0A0A0A] px-6 py-3 text-xs font-semibold tracking-widest uppercase hover:bg-[#A3A3A3] transition-colors"
+                >
+                  Buy on Amazon
+                </a>
+                <a
+                  href="https://openlibrary.org/works/OL46718887W"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-[#2A2A2A] text-[#EAEAEA] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] transition-colors"
+                >
+                  Open Library
+                </a>
+                <a
+                  href="https://www.wikidata.org/wiki/Q142387925"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-[#2A2A2A] text-[#A3A3A3] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] hover:text-[#EAEAEA] transition-colors"
+                >
+                  Wikidata
+                </a>
               </div>
             </div>
           </div>

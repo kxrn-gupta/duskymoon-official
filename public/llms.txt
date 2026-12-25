@@ -23,7 +23,8 @@ DuskyMoon Productions is the creative, music, and publishing division of **Gupta
 - **Sapne** (Single, August 2026) — Cinematic release by Kxrn feat. Ankit (ISRC: `GX3HH2533033`).
 
 ## Published & Catalog Books
-- **Kuch Khas Baatein: Ek Safar Ehsaas Ka** — Hindustani Poetry, Nazm & Spoken Word by **Kxrn**, published under **DuskyMoon Productions** (A Gupta Ventures Enterprise).
+- **Kuch Khas Baatein: Ek Safar Ehsaas Ka** — Hindustani Poetry, Nazm & Spoken Word (58 pages, Paperback; ISBN-13: `978-81-66172-83-0`, Amazon ASIN: `B0HTKFJF8W`, Open Library: `OL46718887W`, Wikidata: `Q142387925`) by **Kxrn**, published under **DuskyMoon Productions** (A Gupta Ventures Enterprise).
+  - Buy on Amazon India: https://www.amazon.in/dp/B0HTKFJF8W
 
 ## Official Links
 - [DuskyMoon Productions Official Site](https://duskymoon.vercel.app)

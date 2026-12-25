@@ -194,6 +194,9 @@ const jsonLd = {
       "@type": "Book",
       "@id": "https://duskymoon.vercel.app/publishing#kuch-khas-baatein",
       "name": "Kuch Khas Baatein: Ek Safar Ehsaas Ka",
+      "isbn": "978-81-66172-83-0",
+      "numberOfPages": 58,
+      "bookFormat": "https://schema.org/Paperback",
       "author": {
         "@id": "https://duskymoon.vercel.app/#founder"
       },
@@ -201,7 +204,12 @@ const jsonLd = {
         "@id": "https://duskymoon.vercel.app/#organization"
       },
       "genre": ["Hindustani Poetry", "Nazm", "Spoken Word"],
-      "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg"
+      "image": "https://duskymoon.vercel.app/assets/books/kuch-khas-baatein.jpg",
+      "sameAs": [
+        "https://www.amazon.in/dp/B0HTKFJF8W",
+        "https://openlibrary.org/works/OL46718887W",
+        "https://www.wikidata.org/wiki/Q142387925"
+      ]
     },
     {
       "@type": "WebSite",
@@ -279,7 +287,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
       <head>
         <script
@@ -287,7 +295,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EAEAEA]">
+      <body className="min-h-screen flex flex-col bg-[#0A0A0A] text-[#EAEAEA]">
         <SmoothScroll>
           <Navbar />
           <main className="flex-1">{children}</main>
