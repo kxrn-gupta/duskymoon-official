@@ -2,22 +2,22 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0A0A0A] border-t border-[#2A2A2A] py-12">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+    <footer className="bg-[#0A0A0A] border-t border-[#2A2A2A] py-12 sm:py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-10 sm:mb-12">
           <div>
-            <h3 className="text-[#EAEAEA] text-lg font-bold tracking-widest uppercase mb-4">
+            <h3 className="text-[#EAEAEA] text-lg font-bold tracking-[0.2em] uppercase mb-4">
               DuskyMoon
             </h3>
-            <p className="text-[#A3A3A3] text-sm leading-relaxed">
+            <p className="text-[#A3A3A3] text-sm leading-relaxed max-w-xs">
               Independent record label, official book publishing imprint, and editorial house. A creative division of Gupta Ventures (New Delhi, India).
             </p>
           </div>
           <div>
-            <h4 className="text-[#EAEAEA] text-sm font-semibold tracking-wider uppercase mb-4">
+            <h4 className="text-[#EAEAEA] text-xs font-semibold tracking-[0.2em] uppercase mb-4">
               Navigation
             </h4>
-            <ul className="space-y-2">
+            <ul className="space-y-2.5">
               <li>
                 <Link href="/roster" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
                   Artist Roster
@@ -41,10 +41,10 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4 className="text-[#EAEAEA] text-sm font-semibold tracking-wider uppercase mb-4">
+            <h4 className="text-[#EAEAEA] text-xs font-semibold tracking-[0.2em] uppercase mb-4">
               Connect
             </h4>
-            <ul className="space-y-2">
+            <ul className="space-y-2.5">
               <li>
                 <a href="https://open.spotify.com/artist/57sDiEfeHnIZX2g7gvPBR2" target="_blank" rel="noopener noreferrer" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
                   Spotify
@@ -63,10 +63,10 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4 className="text-[#EAEAEA] text-sm font-semibold tracking-wider uppercase mb-4">
+            <h4 className="text-[#EAEAEA] text-xs font-semibold tracking-[0.2em] uppercase mb-4">
               Ecosystem
             </h4>
-            <ul className="space-y-2">
+            <ul className="space-y-2.5">
               <li>
                 <a href="https://www.crunchbase.com/organization/gupta-ventures" target="_blank" rel="noopener noreferrer" className="text-[#A3A3A3] hover:text-[#EAEAEA] transition-colors text-sm">
                   Gupta Ventures (Parent)
@@ -85,12 +85,15 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-[#2A2A2A] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-[#A3A3A3] text-xs">
+        <div className="border-t border-[#2A2A2A] pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <p className="text-[#8E8E8E] text-xs">
             &copy; {new Date().getFullYear()} DuskyMoon Productions &middot; Gupta Ventures. All rights reserved.
           </p>
-          <p className="text-xs text-[#A3A3A3]">
-            Founded by <a href="https://kxrn.is-a.dev" rel="dofollow" target="_blank" className="text-[#EAEAEA] hover:text-[#A3A3A3] transition-colors">Karan Gupta (Kxrn)</a>
+          <p className="text-xs text-[#8E8E8E]">
+            Founded by{' '}
+            <a href="https://kxrn.is-a.dev" rel="dofollow" target="_blank" className="text-[#EAEAEA] hover:text-[#A3A3A3] transition-colors">
+              Karan Gupta (Kxrn)
+            </a>
           </p>
         </div>
       </div>

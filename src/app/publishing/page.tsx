@@ -91,7 +91,7 @@ const publishingJsonLd = {
 
 export default function PublishingPage() {
   return (
-    <div className="min-h-screen pt-28 pb-20 px-6">
+    <div className="min-h-screen pt-24 sm:pt-28 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(publishingJsonLd) }}
@@ -99,14 +99,14 @@ export default function PublishingPage() {
 
       <div className="max-w-5xl mx-auto">
         {/* Header */}
-        <div className="mb-16 border-b border-[#2A2A2A] pb-12">
+        <div className="mb-12 sm:mb-16 border-b border-[#2A2A2A] pb-10 sm:pb-12">
           <p className="text-[#8E8E8E] text-xs font-semibold tracking-[0.25em] uppercase mb-4">
             Gupta Ventures &middot; Creative &amp; Publishing Division
           </p>
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-[#EAEAEA] mb-6">
+          <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#EAEAEA] mb-5 sm:mb-6">
             Books, Imprint &amp; Editorial
           </h1>
-          <p className="text-[#A3A3A3] text-lg max-w-3xl leading-relaxed">
+          <p className="text-[#A3A3A3] text-base sm:text-lg max-w-3xl leading-relaxed">
             Beyond independent music, DuskyMoon Productions serves as the official book publishing
             imprint and editorial house of{" "}
             <a
@@ -123,19 +123,19 @@ export default function PublishingPage() {
         </div>
 
         {/* Featured Book: Kuch Khas Baatein */}
-        <section className="mb-20">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+        <section className="mb-16 sm:mb-20">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 mb-6 sm:mb-8">
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-[#EAEAEA]">
               Featured Title
             </h2>
-            <span className="inline-block border border-[#2A2A2A] bg-[#121212] text-[#A3A3A3] px-3 py-1 text-xs font-semibold tracking-wider uppercase">
+            <span className="inline-block w-fit border border-[#2A2A2A] bg-[#121212] text-[#A3A3A3] px-3 py-1 text-[11px] sm:text-xs font-semibold tracking-wider uppercase">
               Hindustani Poetry &middot; Nazm &middot; Spoken Word
             </span>
           </div>
 
-          <div className="bg-[#121212] border border-[#2A2A2A] p-6 md:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div className="bg-[#121212] border border-[#2A2A2A] p-5 sm:p-8 md:p-10 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center">
             <div className="md:col-span-4">
-              <div className="aspect-[2/3] overflow-hidden bg-[#0A0A0A] border border-[#2A2A2A]">
+              <div className="max-w-[240px] sm:max-w-[280px] md:max-w-none mx-auto aspect-[2/3] overflow-hidden bg-[#0A0A0A] border border-[#2A2A2A] shadow-2xl">
                 <img
                   src="/assets/books/kuch-khas-baatein.jpg"
                   alt="Kuch Khas Baatein: Ek Safar Ehsaas Ka by Kxrn"
@@ -147,10 +147,10 @@ export default function PublishingPage() {
               <p className="text-[#8E8E8E] text-xs font-semibold tracking-widest uppercase">
                 By Kxrn (Karan Gupta) &middot; DuskyMoon Productions
               </p>
-              <h3 className="text-3xl md:text-4xl font-bold text-[#EAEAEA]">
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#EAEAEA]">
                 Kuch Khas Baatein
               </h3>
-              <p className="text-[#A3A3A3] text-base italic">
+              <p className="text-[#A3A3A3] text-sm sm:text-base italic">
                 Ek Safar Ehsaas Ka
               </p>
               <blockquote className="border-l-2 border-[#2A2A2A] pl-4 text-[#A3A3A3] text-sm italic">
@@ -164,17 +164,17 @@ export default function PublishingPage() {
                 nazm ek sacchi kahani hai — jo dabe hue dard ko sehla sake, aur tanhaiyon me ek naya
                 chirag jala sake.
               </p>
-              <div className="pt-2 flex flex-wrap gap-3 text-xs text-[#8E8E8E] uppercase tracking-wider">
-                <span className="border border-[#2A2A2A] px-3 py-1">ISBN-13: 978-81-66172-83-0</span>
-                <span className="border border-[#2A2A2A] px-3 py-1">58 Pages &middot; Paperback</span>
-                <span className="border border-[#2A2A2A] px-3 py-1">Imprint: DuskyMoon Productions</span>
+              <div className="pt-2 flex flex-wrap gap-2 sm:gap-3 text-[11px] sm:text-xs text-[#8E8E8E] uppercase tracking-wider">
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">ISBN-13: 978-81-66172-83-0</span>
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">58 Pages &middot; Paperback</span>
+                <span className="border border-[#2A2A2A] px-2.5 sm:px-3 py-1">Imprint: DuskyMoon Productions</span>
               </div>
-              <div className="pt-4 flex flex-wrap gap-3">
+              <div className="pt-4 flex flex-col sm:flex-row flex-wrap gap-3">
                 <a
                   href="https://www.amazon.in/dp/B0HTKFJF8W"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#EAEAEA] text-[#0A0A0A] px-6 py-3 text-xs font-semibold tracking-widest uppercase hover:bg-[#A3A3A3] transition-colors"
+                  className="w-full sm:w-auto text-center bg-[#EAEAEA] text-[#0A0A0A] px-6 py-3 text-xs font-semibold tracking-widest uppercase hover:bg-[#A3A3A3] transition-colors"
                 >
                   Buy on Amazon
                 </a>
@@ -182,7 +182,7 @@ export default function PublishingPage() {
                   href="https://openlibrary.org/works/OL46718887W"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="border border-[#2A2A2A] text-[#EAEAEA] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] transition-colors"
+                  className="w-full sm:w-auto text-center border border-[#2A2A2A] text-[#EAEAEA] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] transition-colors"
                 >
                   Open Library
                 </a>
@@ -190,7 +190,7 @@ export default function PublishingPage() {
                   href="https://www.wikidata.org/wiki/Q142387925"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="border border-[#2A2A2A] text-[#A3A3A3] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] hover:text-[#EAEAEA] transition-colors"
+                  className="w-full sm:w-auto text-center border border-[#2A2A2A] text-[#A3A3A3] px-5 py-3 text-xs font-semibold tracking-widest uppercase hover:border-[#EAEAEA] hover:text-[#EAEAEA] transition-colors"
                 >
                   Wikidata
                 </a>
