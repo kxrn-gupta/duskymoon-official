@@ -59,13 +59,13 @@ export default function ReleasesPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-300" />
                 <div className="absolute bottom-0 left-0 right-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                  <div className="flex gap-3">
+                  <div className="flex flex-wrap gap-2">
                     {release.links.spotify && (
                       <a
                         href={release.links.spotify}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="bg-[#EAEAEA] text-[#0A0A0A] px-4 py-2 text-xs font-semibold tracking-wider uppercase hover:bg-[#A3A3A3] transition-colors"
+                        className="bg-[#EAEAEA] text-[#0A0A0A] px-3 py-2 text-xs font-semibold tracking-wider uppercase hover:bg-[#A3A3A3] transition-colors"
                       >
                         Spotify
                       </a>
@@ -75,9 +75,19 @@ export default function ReleasesPage() {
                         href={release.links.appleMusic}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="border border-[#EAEAEA] text-[#EAEAEA] px-4 py-2 text-xs font-semibold tracking-wider uppercase hover:bg-[#EAEAEA] hover:text-[#0A0A0A] transition-all"
+                        className="border border-[#EAEAEA] text-[#EAEAEA] px-3 py-2 text-xs font-semibold tracking-wider uppercase hover:bg-[#EAEAEA] hover:text-[#0A0A0A] transition-all"
                       >
                         Apple Music
+                      </a>
+                    )}
+                    {release.links.youtube && (
+                      <a
+                        href={release.links.youtube}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="border border-[#2A2A2A] bg-[#121212] text-[#EAEAEA] px-3 py-2 text-xs font-semibold tracking-wider uppercase hover:border-[#EAEAEA] transition-all"
+                      >
+                        {release.links.youtube.includes('jiosaavn') ? 'JioSaavn' : 'YouTube'}
                       </a>
                     )}
                   </div>

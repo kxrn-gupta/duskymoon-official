@@ -244,34 +244,77 @@ export default function PublishingPage() {
             Articles &amp; Editorial
           </h2>
           <p className="text-[#A3A3A3] text-base max-w-2xl mb-8 leading-relaxed">
-            DuskyMoon Editorial publishes long-form writing at the intersection of independent music,
-            local-first software engineering, creative direction, and modern Indian culture.
+            Published essays, engineering deep-dives, and founder features by Karan Gupta (Kxrn)
+            across HackerNoon, DEV.to, Medium, and CoderLegion.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-[#121212] border border-[#2A2A2A] p-6">
+            <a
+              href="https://hackernoon.com/behind-the-code-how-a-19-year-old-music-producer-builds-zero-cost-ai-systems"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#121212] border border-[#2A2A2A] p-6 hover:border-[#8E8E8E] transition-colors block"
+            >
               <span className="text-[#8E8E8E] text-xs font-semibold tracking-wider uppercase">
-                Creative &amp; Sound
+                HackerNoon Feature
               </span>
               <h3 className="text-[#EAEAEA] text-lg font-bold mt-2 mb-2">
-                Independent Label Architecture
+                Behind the Code: How a 19-Year-Old Music Producer Builds Zero-Cost AI Systems
               </h3>
               <p className="text-[#A3A3A3] text-sm leading-relaxed">
-                Breakdowns on sonic minimalism, devotional lo-fi (&ldquo;Roothi Radhe&rdquo;), and
-                building a self-sustaining artist roster without major-label bloat.
+                Bridging independent music production at DuskyMoon with local-first software architecture.
               </p>
-            </div>
-            <div className="bg-[#121212] border border-[#2A2A2A] p-6">
+            </a>
+
+            <a
+              href="https://coderlegion.com/27523/building-zero-cost-multi-agent-orchestrators-local-assistants-journey-with-swarmforge"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#121212] border border-[#2A2A2A] p-6 hover:border-[#8E8E8E] transition-colors block"
+            >
               <span className="text-[#8E8E8E] text-xs font-semibold tracking-wider uppercase">
-                Publishing &amp; Culture
+                CoderLegion &middot; Systems
               </span>
               <h3 className="text-[#EAEAEA] text-lg font-bold mt-2 mb-2">
-                Creator-Owned IP in India
+                Building Zero-Cost Multi-Agent Orchestrators: Journey with SwarmForge
               </h3>
               <p className="text-[#A3A3A3] text-sm leading-relaxed">
-                Practical notes on ISBN publishing, music rights, and owning both creative IP and
-                physical/digital distribution under one roof.
+                Engineering local-first multi-agent orchestration without burning cloud credits.
               </p>
-            </div>
+            </a>
+
+            <a
+              href="https://dev.to/karan5028ji/how-to-build-certify-an-autonomous-ai-agent-in-45-minutes-for-free-microsoft-copilot-studio-52pf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#121212] border border-[#2A2A2A] p-6 hover:border-[#8E8E8E] transition-colors block"
+            >
+              <span className="text-[#8E8E8E] text-xs font-semibold tracking-wider uppercase">
+                DEV.to &middot; Technical Guide
+              </span>
+              <h3 className="text-[#EAEAEA] text-lg font-bold mt-2 mb-2">
+                How to Build &amp; Certify an Autonomous AI Agent in 45 Minutes for Free
+              </h3>
+              <p className="text-[#A3A3A3] text-sm leading-relaxed">
+                Step-by-step walkthrough on Microsoft Copilot Studio and Applied Skills certification.
+              </p>
+            </a>
+
+            <a
+              href="https://medium.com/@karan5028ji/why-90-of-ai-chatbots-fail-in-production-and-how-enterprise-autonomous-agents-actually-work-542ba2dcca48"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#121212] border border-[#2A2A2A] p-6 hover:border-[#8E8E8E] transition-colors block"
+            >
+              <span className="text-[#8E8E8E] text-xs font-semibold tracking-wider uppercase">
+                Medium &middot; Architecture
+              </span>
+              <h3 className="text-[#EAEAEA] text-lg font-bold mt-2 mb-2">
+                Why 90% of AI Chatbots Fail in Production
+              </h3>
+              <p className="text-[#A3A3A3] text-sm leading-relaxed">
+                How deterministic guardrails and structured tool routing power real enterprise agents.
+              </p>
+            </a>
           </div>
         </section>
 
